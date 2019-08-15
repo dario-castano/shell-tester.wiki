@@ -23,7 +23,7 @@ You can see an example [here](https://github.com/dario-castano/shell-tester/blob
 2. **Goal:** The thing you want to achieve with the function or command
 3. **Usage:** How should i write the command (The syntax)
 4. **Notes:** What should be taking in account when we are using this function
-5. **Expected return:** If this function or command should return something, write the value here, otherwise write void
+5. **Expected return:** If this function or command should return something, write the value here, otherwise write `void`
 6. **Expected output:** If this function or command should show any output explain here, otherwise write None
 7. **Example:** Add a code snippet with at least one example
 8. **In this case, simple shell should be:** If your own shell should success running the function or command you should write `success`, otherwise write `fail`.
