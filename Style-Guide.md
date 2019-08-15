@@ -7,7 +7,7 @@ Files must be named with the following structure:
 `<task>-<title>.md`
 
 Where:
-1. `<task>` is the number of the task in the Holberton's project. You should use 2 digits (if your task are in the range 1 to 9 please add a padding zero).
+1. `<task>` is the number of the task in the Holberton's project. You should use 2 digits (if your task are in the range 0 to 9 please add a padding zero).
 2. `<title>` is the title you just wrote inside the markdown file (the title of the test).
 
 ## File saving
