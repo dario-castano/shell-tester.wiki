@@ -1,5 +1,5 @@
 # Style Guide
-This style guide will show you how to contribute with this repository. You must follow this guide if you want your test proposals will be added here. 
+This style guide will show you how to contribute with this repository. You must follow this guide if you want your test proposals to be added here. 
 
 ## File naming
 Files must be named with the following structure:
